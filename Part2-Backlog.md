@@ -18,4 +18,5 @@
 
 
 ## Experiment
-![screencapture-github-orgs-CMPUT301F22T07-projects-10-2022-10-08-15_31_56](https://user-images.githubusercontent.com/90810668/194728504-307a1782-e259-4840-ae45-c4e4a0b2a30a.png)
+![image](https://user-images.githubusercontent.com/90810668/194728636-29825e8d-7c69-4958-93e7-7f43c29ccc84.png)
+
