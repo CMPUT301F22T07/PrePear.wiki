@@ -14,7 +14,7 @@
 
 * **Risk** is assigned using values "**Low**", "**Medium**" and "**High**".
 
-* The assignment of risk and story points was done via consensus
+* The assignment of risk and story points was done via consensus.
 
 
 ## Experiment
