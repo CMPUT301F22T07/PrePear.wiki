@@ -27,7 +27,7 @@ Jiayin He | jiayin7
 
 * Part 2
 
-  
+  [Backlog](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Backlog)
 
 # Misc
 
