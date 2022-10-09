@@ -23,15 +23,26 @@ Jiayin He | jiayin7
 
 * Part 1
 
+   [Project Part 1 Info on eClass](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332636)
+
    [Team](https://github.com/CMPUT301F22T07/PrePear/blob/main/doc/team.txt)
 
 * Part 2
 
+  [Project Part 2 -- Preparation Info on eClass](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332637)
+
   [Backlog](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Backlog)
 
-  [StoryBoard](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Storyboard)
+  [UI MockUps/StoryBoard](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Storyboard)
 
   [CRC cards](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-CRC-Cards)
+
+* Part 3
+
+
+* Part 4
+
+
 # Misc
 
 
