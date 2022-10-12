@@ -18,7 +18,7 @@ Jiayin He | jiayin7
 
 # Meeting Sessions
 * [Meeting-2022-10-08](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-10-08)
-* [Meeting-2022-10-08](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-10-11)
+* [Meeting-2022-10-11](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-10-11)
 
 # Project Milestones
 
