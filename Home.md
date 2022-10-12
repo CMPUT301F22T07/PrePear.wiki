@@ -25,7 +25,6 @@ Jiayin He | jiayin7
 * Part 1
 
    * [Project Part 1 Info on eClass](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332636)
-
    * [Team](https://github.com/CMPUT301F22T07/PrePear/blob/main/doc/team.txt)
 
 * Part 2
