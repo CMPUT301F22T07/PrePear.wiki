@@ -6,6 +6,8 @@
 
 ## Storyboard without Prototypes(Arrows):
 
+<img width="892" alt="UI_MockUps_Pt2" src="https://user-images.githubusercontent.com/74351290/195510318-3ed408f9-5f3e-4401-b811-596cda8b2032.png">
+
 
 ## Storyboard:
 
