@@ -5,7 +5,8 @@
 * The entire team created the issues in group sessions, dividing the work equally
 
 ## Storyboard without Prototypes(Arrows):
-![image](https://user-images.githubusercontent.com/74351290/195512006-a3a67484-dbca-443e-abfa-d42883c4b950.png)
+
+![Prepear UI Mockup](https://user-images.githubusercontent.com/74351290/195513678-2b6c94e5-2385-4a0e-b123-733a56a1a5db.png)
 
 
 
