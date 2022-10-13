@@ -11,4 +11,5 @@
 
 
 
-- Click "**Prototype**" to reveal the StoryBoard Diagram with all added arrows [Figma Link](https://www.figma.com/file/P5U2xw12kq3cgt0AU1aQi0/Prepear-UI-Mockup?node-id=0%3A1)
+- Click "**Prototype**" to reveal the StoryBoard Diagram with all added arrows, otherwise by default it shows the look without arrows [Figma Link](https://www.figma.com/file/P5U2xw12kq3cgt0AU1aQi0/Prepear-UI-Mockup?node-id=0%3A1)
+- Inside the Google Drive Folder [Project Part 2](https://drive.google.com/drive/folders/1DDE_0RWC2p2ZEYqy7afTGsj5ijMWHq5o?usp=sharing), the .pdf file named "Prepear_UI_Mockup_detailed_look" can be viewed and see every part of the StoryBoard Diagram in detail. 
