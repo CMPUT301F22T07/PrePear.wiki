@@ -36,7 +36,8 @@ Jiayin He | jiayin7
   * [CRC cards](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-CRC-Cards)
 
 * Part 3
-
+  * [Project Part 3 -- Half-Way Checkpoint](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332639)
+  * 
 
 * Part 4
 
