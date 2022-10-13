@@ -11,4 +11,4 @@
 
 
 
-[Figma Link](https://www.figma.com/file/P5U2xw12kq3cgt0AU1aQi0/Prepear-UI-Mockup?node-id=0%3A1)
+- Click "**Prototype**" to reveal the StoryBoard Diagram with all added arrows [Figma Link](https://www.figma.com/file/P5U2xw12kq3cgt0AU1aQi0/Prepear-UI-Mockup?node-id=0%3A1)
