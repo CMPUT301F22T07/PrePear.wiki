@@ -19,7 +19,7 @@ Converting form the initial partial user stories into a backlog of the product's
 * The assignment of risk and story points was done via consensus.
 
 
-## Experiment
+## Prepear's Backlog
 * Stories that will be released for the half-way checkpoint are labelled with "**Released for Half-Way CheckPoint**".
 
 
