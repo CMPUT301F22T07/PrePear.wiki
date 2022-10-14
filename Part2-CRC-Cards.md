@@ -1,6 +1,6 @@
 # CRC Cards
 
-* **Object-Oriented Analysis**: Document our initial object-oriented analysis using **CRC cards**, focusing on the** most important anticipated classes**, **their responsibilities**, and **collaborators**.
+* **Object-Oriented Analysis**: Document our initial object-oriented analysis using **CRC cards**, focusing on the most **important anticipated classes**, **their responsibilities**, and **collaborators**.
 
 ![CRC_Cards_Pt1](https://user-images.githubusercontent.com/74351290/195653609-9713fec9-06f0-407a-9175-3441369961c6.PNG)
 
