@@ -6,12 +6,13 @@
 
 ## Storyboard without Prototypes(Arrows):
 
-![Prepear UI Mockup](https://user-images.githubusercontent.com/74351290/195513678-2b6c94e5-2385-4a0e-b123-733a56a1a5db.png)
+![Prepear UI Mockup](https://user-images.githubusercontent.com/74351290/195786311-80f31f43-c379-481e-b409-1d27171b678d.png)
+
 
 
 ## Storyboard:
 
-![UI_MockUps_Pt2](https://user-images.githubusercontent.com/74351290/195510975-0aa84e7b-796f-43c0-88ca-e927cf1fdb47.png)
+
 
 
 
