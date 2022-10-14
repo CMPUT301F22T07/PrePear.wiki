@@ -21,6 +21,10 @@
 
 ## Flow Explanation:
 
+![image](https://user-images.githubusercontent.com/74351290/195803867-6073db19-b567-4499-b721-da285917e7a6.png)
+
+![image](https://user-images.githubusercontent.com/74351290/195803965-7a9660f4-5a8c-421b-ad93-636e34b3cddd.png)
+
 
 
 
