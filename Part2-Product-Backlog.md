@@ -28,7 +28,7 @@ Converting from the initial partial user stories into a backlog of the product's
 
 
 ## User Stories in Detail
-* Ingredient Storage: 
+* ### Ingredient Storage: 
 
 
 ![image](https://user-images.githubusercontent.com/74351290/195932055-4b68afcf-90eb-43c4-8129-ffc5418913c0.png)
@@ -38,7 +38,7 @@ Converting from the initial partial user stories into a backlog of the product's
 ![image](https://user-images.githubusercontent.com/74351290/195932227-7aa7ee40-087f-48d8-90e1-1a544439a217.png)
 ![image](https://user-images.githubusercontent.com/74351290/195932288-620dbf37-f8cc-4b4a-95d6-5fa578d4d6a5.png)
 
-* Recipes: 
+* ### Recipes: 
 
 ![image](https://user-images.githubusercontent.com/74351290/195932795-6eb7ea30-cfd5-4511-a1e5-e35cfa4bdc86.png)
 ![image](https://user-images.githubusercontent.com/74351290/195932866-2ed2760f-c409-48ab-88ca-bc7512a63cc9.png)
@@ -49,7 +49,7 @@ Converting from the initial partial user stories into a backlog of the product's
 ![image](https://user-images.githubusercontent.com/74351290/195933098-1ea79050-a2c9-4090-b1db-f5bb1ae4d4f2.png)
 ![image](https://user-images.githubusercontent.com/74351290/195933124-d535c132-ae0a-4620-b8f8-2b02ba59ee79.png)
 
-* Meal Plan:
+* ### Meal Plan:
 
 
 ![image](https://user-images.githubusercontent.com/74351290/195933667-e1909cd8-1560-4072-b0f6-9b09995958db.png)
@@ -58,7 +58,7 @@ Converting from the initial partial user stories into a backlog of the product's
 ![image](https://user-images.githubusercontent.com/74351290/195934456-3882e230-3b32-4cee-ad44-27d79b4e3909.png)
 
 
-* Shopping List: 
+* ### Shopping List: 
 
 
 ![image](https://user-images.githubusercontent.com/74351290/195934545-3b95351b-6dbc-4e5e-9cda-0e0ce0d2b5fa.png)
