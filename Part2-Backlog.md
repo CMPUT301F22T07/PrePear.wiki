@@ -12,7 +12,7 @@ Form the initial partial user stories into a backlog of the product's requiremen
 
 * Each issue specifies unknowns that should be determined before starting work on the issue.
 
-* **Story points** are allocated using natural number values (**1, 2, 3, 4, 5, 6, 7, 8, 9**)
+* **Story points** are allocated using fibonacci values (**1, 2, 3, 4, 5, 6, 7, 8, 9**)
 
 * **Risk** is assigned using values "**Low**", "**Medium**" and "**High**".
 
