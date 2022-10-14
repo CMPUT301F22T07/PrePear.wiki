@@ -1,6 +1,6 @@
 # Project Part 2 Backlog
 
-Form the initial partial user stories into a backlog of the product's requirements. For each user story, estimate its size in story points, and denote its risk level (i.e., low, medium, or high). These requirements will likely evolve and should be maintained up-to-date throughout the project. Make sure they are numbered for easy reference. Note which stories will be released for the half-way checkpoint.
+Converting form the initial partial user stories into a backlog of the product's requirements. For each user story, estimate its size in story points, and denote its risk level (i.e., low, medium, or high). These requirements will likely evolve and should be maintained up-to-date throughout the project. Make sure they are numbered for easy reference. Note which stories will be released for the half-way checkpoint.
 
 # Issue Records
 
@@ -20,5 +20,9 @@ Form the initial partial user stories into a backlog of the product's requiremen
 
 
 ## Experiment
-![image](https://user-images.githubusercontent.com/90810668/194728636-29825e8d-7c69-4958-93e7-7f43c29ccc84.png)
+* Stories that will be released for the half-way checkpoint are labelled with "**Released for Half-Way CheckPoint**".
+
+
+![released-halfcheckpt](https://user-images.githubusercontent.com/74351290/195806235-16663ddc-c7c7-4b4e-96f5-14964facefa2.PNG)
+![user-stories-pt2](https://user-images.githubusercontent.com/74351290/195806257-20ec210c-38b6-46ee-9f06-cef423e50732.PNG)
 
