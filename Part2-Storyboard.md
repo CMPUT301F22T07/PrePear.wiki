@@ -6,7 +6,7 @@
 
 ## Storyboard without Prototypes(Arrows):
 * In-detailed comments for every page/activity are established under every page/activity.
-* In-detailed comments can be read closely using the section of [Look into our UI MockUps/StoryBoard Sequences.](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Storyboard/_edit#look-into-our-ui-mockupsstoryboard-sequences)
+* In-detailed comments can be read closely using the section of [Take a Close Look into Our UI MockUps/StoryBoard Sequences.](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Storyboard/_edit#take-a-close-look-into-our-ui-mockupsstoryboard-sequences)
 * Overall explanations of the StoryBoard Diagram's Flows can be found [here.](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Storyboard/_edit#flow-explanation)
 
 ![Prepear UI Mockup](https://user-images.githubusercontent.com/74351290/195786311-80f31f43-c379-481e-b409-1d27171b678d.png)
