@@ -9,13 +9,15 @@
 * In-detailed comments can be read closely using the section of [Take a Close Look into Our UI MockUps/StoryBoard Sequences.](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Storyboard#take-a-close-look-into-our-ui-mockupsstoryboard-sequences)
 * Overall explanations of the StoryBoard Diagram's Flows can be found [here.](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Storyboard#flow-explanation)
 
-![Prepear UI Mockup](https://user-images.githubusercontent.com/74351290/195786311-80f31f43-c379-481e-b409-1d27171b678d.png)
+![Prepear UI Mockup](https://user-images.githubusercontent.com/74351290/195937718-1bef692b-21a9-42ee-83ac-fd1b00adae2e.png)
+
 
 
 
 ## Storyboard:
 
-![Prepear UI MockupWA](https://user-images.githubusercontent.com/74351290/195787928-ed37b4fd-e2a6-4229-8b95-bad5d1939fc1.png)
+![image](https://user-images.githubusercontent.com/74351290/195937910-bed2a6a6-bebb-488b-b40b-d7fe180691c1.png)
+
 
 
 
