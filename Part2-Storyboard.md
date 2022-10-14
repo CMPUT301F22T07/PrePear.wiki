@@ -26,7 +26,7 @@
 
 
 
-## Look into our UI MockUps/StoryBoard Sequences:
+## Take a Close Look into Our UI MockUps/StoryBoard Sequences:
 - Click "**Prototype**" to reveal the StoryBoard Diagram with all added arrows, otherwise by default it shows the look without arrows. 
 [Our UI MockUps/StoryBoard Diagram created on Figma](https://www.figma.com/file/P5U2xw12kq3cgt0AU1aQi0/Prepear-UI-Mockup?node-id=0%3A1)
 - Inside the Google Drive Folder [Project Part 2](https://drive.google.com/drive/folders/1DDE_0RWC2p2ZEYqy7afTGsj5ijMWHq5o?usp=sharing), the **.pdf file** named "**Prepear_UI_Mockup_detailed_look**" can be viewed and see every single page/activity of the StoryBoard Diagram in detail. 
