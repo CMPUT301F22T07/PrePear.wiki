@@ -21,7 +21,7 @@ Jiayin He | jiayin7
 * [Meeting-2022-10-11](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-10-11)
 * [Meeting-2022-10-15](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-10-15)
 
-# Project Milestones
+# Project Parts
 
 * Part 1
 
@@ -41,6 +41,8 @@ Jiayin He | jiayin7
 
 * Part 4
 
+# Project Milestones
+* [Project Part 3 Milestone](https://github.com/CMPUT301F22T07/PrePear/milestone/3)
 
 # Misc
 
