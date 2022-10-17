@@ -37,7 +37,7 @@ Jiayin He | jiayin7
 
 * Part 3
   * [Project Part 3 -- Half-Way Checkpoint Info on eClass](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332639)
-  * [Up-to-Date Product Backlog](https://github.com/CMPUT301F22T07/PrePear/wiki/Up-to-Date-Product-Backlog)
+  * [Up-to-Date Product Backlog](https://github.com/CMPUT301F22T07/PrePear/wiki/Part-3-Product-Backlog)
   * [Up-to-date UI MockUps && Storyboard Sequences](https://github.com/CMPUT301F22T07/PrePear/wiki/Part-3-Storyboard)
   * [Up-to-date CRC cards](https://github.com/CMPUT301F22T07/PrePear/wiki/Part-3-CRC-Cards)
 * Part 4
