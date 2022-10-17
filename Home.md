@@ -32,13 +32,14 @@ Jiayin He | jiayin7
 
   * [Project Part 2 -- Preparation Info on eClass](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332637)
   * [Product Backlog](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Product-Backlog#project-part-2-backlog)
-  * [UI MockUps&&Storyboard Sequences](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Storyboard)
+  * [UI MockUps && Storyboard Sequences](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Storyboard)
   * [CRC cards](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-CRC-Cards)
 
 * Part 3
   * [Project Part 3 -- Half-Way Checkpoint Info on eClass](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332639)
   * [Up-to-Date Product Backlog](https://github.com/CMPUT301F22T07/PrePear/wiki/Up-to-Date-Product-Backlog)
-
+  * [Up-to-date UI MockUps && Storyboard Sequences]()
+  * [Up-to-date CRC cards]()
 * Part 4
 
 # Project Milestones
