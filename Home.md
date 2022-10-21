@@ -20,6 +20,7 @@ Jiayin He | jiayin7
 * [Meeting-2022-10-08](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-10-08)
 * [Meeting-2022-10-11](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-10-11)
 * [Meeting-2022-10-15](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-10-15)
+* [Meeting-2022-10-22](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-10-22)
 
 # Project Parts
 
