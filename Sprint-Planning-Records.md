@@ -9,4 +9,4 @@
 
 ##  10.29 - 11.2
 * Testing 
-* Add comments block in UML
+* Add comment blocks in the UML Diagram
