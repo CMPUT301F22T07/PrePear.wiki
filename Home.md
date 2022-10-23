@@ -42,6 +42,7 @@ Jiayin He | jiayin7
   * [Up-to-Date Product Backlog](https://github.com/CMPUT301F22T07/PrePear/wiki/Part-3-Product-Backlog)
   * [Up-to-date UI MockUps && Storyboard Sequences](https://github.com/CMPUT301F22T07/PrePear/wiki/Part-3-Storyboard)
   * [Up-to-date CRC cards](https://github.com/CMPUT301F22T07/PrePear/wiki/Part-3-CRC-Cards)
+  * [Sprint Planning](https://github.com/CMPUT301F22T07/PrePear/wiki/Sprint-Planning-Records)
 * Part 4
 
 # Project Milestones
