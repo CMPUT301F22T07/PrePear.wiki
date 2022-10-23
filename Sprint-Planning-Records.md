@@ -1,4 +1,5 @@
 # Sprint Planning
+### The week from Oct 22nd to Oct 29th 
 
 ##  10.22 - 10.26
 * Ingredient and Recipe Figma Part
@@ -7,6 +8,9 @@
 ##  10.26 - 10.29
 * CRC Cards keep Up-to-Date
 
+
+### The week from Oct 29th to Nov 5th
+
 ##  10.29 - 11.2
-* Testing Front-End and Back-End
+* Testing Front-End, Back-End and DataBase with realistic test data sets
 * Add comment blocks in the UML Diagram
