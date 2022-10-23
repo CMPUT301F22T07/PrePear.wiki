@@ -7,5 +7,5 @@
 ##  10.26 - 10.29
 * CRC cards updates
 
-##  10.29 - 11.3
+##  10.29 - 11.2
 * testing part
