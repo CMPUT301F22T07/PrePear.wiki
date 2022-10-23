@@ -8,5 +8,5 @@
 * CRC Cards keep Up-to-Date
 
 ##  10.29 - 11.2
-* Testing 
+* Testing Front-End and Back-End
 * Add comment blocks in the UML Diagram
