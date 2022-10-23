@@ -3,7 +3,8 @@
 # Meeting Notes
 
 ## Wed, Oct 26th 2022
-
+Meeting Duration: 
+***
 ### Attendance
 
 - [x] Shihao Liu 
