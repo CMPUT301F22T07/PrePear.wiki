@@ -3,7 +3,7 @@
 # Meeting Notes
 
 ## Wed, Oct 26th 2022
-Meeting Duration: 
+Meeting Duration: 3 hrs
 ***
 ### Attendance
 
