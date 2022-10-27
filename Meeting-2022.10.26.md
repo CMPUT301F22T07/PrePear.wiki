@@ -22,5 +22,6 @@ Meeting Duration: 3 hrs
 
 
 ## Goals
+![image](https://user-images.githubusercontent.com/74351290/198237849-67a35066-7e63-4e30-ae88-a6194067ae4f.png)
 
 
