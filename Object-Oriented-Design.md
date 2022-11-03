@@ -1,4 +1,4 @@
-## UML Class Diagrams with Connected Relationships between Classes
+# UML Class Diagrams with Connected Relationships between Classes
 
 * Document our object-oriented design by using a **UML class diagram** (or **diagrams**), **including details** on **key attributes and methods**
 
@@ -10,3 +10,8 @@
 
 
 ![Project_Part_3_UML drawio](https://user-images.githubusercontent.com/74351290/197740064-bb5eeac1-e58d-4ee3-b4c7-b8bd11c894b0.png)
+
+
+## Need to Complete:
+* Keep Up-to-Date 
+* Comment Blocks are required to add on
