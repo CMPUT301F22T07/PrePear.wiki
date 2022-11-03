@@ -6,10 +6,7 @@
 
 * Our Object-Oriented Design is built with the use of [**diagrams.net**](https://app.diagrams.net/)
 
-* Our original object-oriented design can be found [**here**](https://drive.google.com/file/d/1ubfM94p-Y414rfferL1JYgZNq39p_3Og/view?usp=sharing)
-
-
-![Project_Part_3_UML drawio](https://user-images.githubusercontent.com/74351290/197740064-bb5eeac1-e58d-4ee3-b4c7-b8bd11c894b0.png)
+* Our original object-oriented design can be found [**here.**](https://drive.google.com/file/d/1ubfM94p-Y414rfferL1JYgZNq39p_3Og/view?usp=sharing)
 
 
 ## Need to Complete:
