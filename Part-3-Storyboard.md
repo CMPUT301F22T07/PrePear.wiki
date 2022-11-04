@@ -17,4 +17,4 @@
 
 ***
 
-**In order to have a closer look at each page(frames) via Part 3 Update-to-Date Prepear UI Mockup.pdf[Part 3 Update-to-Date Prepear UI Mockup.pdf](https://drive.google.com/file/d/1gf_49MvjNkX5qkumrlhjieap3CAO3Joq/view?usp=sharing)**
+**In order to have a closer look at each page(frames) via [Part 3 Update-to-Date Prepear UI Mockup.pdf](https://drive.google.com/file/d/1gf_49MvjNkX5qkumrlhjieap3CAO3Joq/view?usp=sharing)**
