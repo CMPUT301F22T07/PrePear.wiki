@@ -9,7 +9,11 @@
 * Our original object-oriented design can be found [**here.**](https://drive.google.com/file/d/1ubfM94p-Y414rfferL1JYgZNq39p_3Og/view?usp=sharing)
 
 
+![Project_Part_3_UML drawio](https://user-images.githubusercontent.com/74351290/199962035-c818c152-bc82-4539-8442-0c0d82f30ca9.png)
+
+
+
 ## Need to Complete:
-* Keep Up-to-Date 
-* Comment Blocks are required to add on
-* Add a DataBaseController Class on
+* Keep Up-to-Date -> Done
+* Comment Blocks are required to add on -> 
+* Add a DataBaseController Class -> Done
