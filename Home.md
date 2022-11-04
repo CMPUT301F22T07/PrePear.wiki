@@ -60,6 +60,6 @@ Jiayin He | jiayin7
 * [Project Part 3 Milestone](https://github.com/CMPUT301F22T07/PrePear/milestone/3)
 
 
-# Misc
+## Misc
 
 
