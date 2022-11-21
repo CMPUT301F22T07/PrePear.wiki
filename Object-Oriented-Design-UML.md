@@ -9,9 +9,10 @@
 * Our original object-oriented design can be found [**here.**](https://drive.google.com/file/d/1ubfM94p-Y414rfferL1JYgZNq39p_3Og/view?usp=sharing)
 
 
+***
 
 
-![Project_Part_3_UML drawio (1)](https://user-images.githubusercontent.com/74351290/200071576-ed37efc9-9b74-4b78-acc4-9fedd0486bf2.png)
+![Project_Part_3_UML drawio](https://user-images.githubusercontent.com/74351290/202961995-b644af2e-650d-4ae9-ab89-a9843486e891.png)
 
 
 
