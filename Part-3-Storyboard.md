@@ -19,7 +19,7 @@
 
 ***
 
-**In order to have a closer look at each page(frames) via [Part 3 Update-to-Date Prepear UI Mockup.pdf](https://drive.google.com/file/d/1gf_49MvjNkX5qkumrlhjieap3CAO3Joq/view?usp=sharing)**
+**In order to have a closer look at each page(frames) via [**Part 3 Update-to-Date Prepear UI Mockup.pdf**](https://drive.google.com/file/d/1BKdOVcgmuUlPJxzwUpxcN7G949yy3BYj/view?usp=sharing)**
 
-**Please click here to download our newest version in .pdf file and to zoom in to see each page
-[Prepear UI Mockup.pdf](https://github.com/CMPUT301F22T07/PrePear/files/10053283/Prepear.UI.Mockup.pdf)
+**Please click here to download our newest version in a .pdf file and to zoom in to see each page
+[**Prepear UI Mockup.pdf**](https://github.com/CMPUT301F22T07/PrePear/files/10053283/Prepear.UI.Mockup.pdf)
