@@ -29,6 +29,10 @@ Jiayin He | jiayin7
 * [Meeting-2022-11-02](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-11-02)
 * [Meeting-2022-11-16](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-11-16)
 * [Meeting-2022-11-19](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-11-19)
+* [Meeting-2022-11-23](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-11-23)
+* [Meeting-2022-11-26](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-11-26)
+* [Meeting-2022-11-27](https://github.com/CMPUT301F22T07/PrePear/wiki/Meeting-2022-11-27)
+
 
 # Project Parts
 
@@ -62,6 +66,7 @@ Jiayin He | jiayin7
   * [Sprint Planning](https://github.com/CMPUT301F22T07/PrePear/wiki/Sprint-Planning-Records)
   * [Final App Demo Prep]()
 
+  ### THE END!!!
 
 
 # **Project Milestones**
