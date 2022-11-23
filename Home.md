@@ -31,19 +31,20 @@ Jiayin He | jiayin7
 
 # Project Parts
 
-* Part 1
+* **Part 1**
 
    * [Project Part 1 Info on eClass](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332636)
    * [Team](https://github.com/CMPUT301F22T07/PrePear/blob/main/doc/team.txt)
 
-* Part 2 -- Preparation
 
+* **Part 2 -- Preparation**
   * [Project Part 2 -- Preparation Info on eClass](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332637)
   * [Product Backlog](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Product-Backlog#project-part-2-backlog)
   * [UI MockUps && Storyboard Sequences](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-Storyboard)
   * [CRC cards](https://github.com/CMPUT301F22T07/PrePear/wiki/Part2-CRC-Cards)
  
-* Part 3 -- Half-way Checkpoint
+
+* **Part 3 -- Half-way Checkpoint**
   * [Project Part 3 -- Half-Way Checkpoint Info on eClass](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332639)
   * [Object-Oriented Design UML](https://github.com/CMPUT301F22T07/PrePear/wiki/Object-Oriented-Design-UML)
   * [Up-to-Date Product Backlog](https://github.com/CMPUT301F22T07/PrePear/wiki/Part-3-Product-Backlog)
@@ -52,16 +53,16 @@ Jiayin He | jiayin7
   * [Sprint Planning](https://github.com/CMPUT301F22T07/PrePear/wiki/Sprint-Planning-Records)
 
 
-* Part 4 -- Final Checkpoint
+* **Part 4 -- Final Checkpoint**
   * [Project Part 4 -- Final Checkpoint Info on eClass](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332641)
   * [Final Object-Oriented Design UML](https://github.com/CMPUT301F22T07/PrePear/wiki/Part-4-Final-Up-to-Date-Object-Oriented-Design)
 
 
-# Project Milestones
+# **Project Milestones**
 * [Project Part 3 Milestone](https://github.com/CMPUT301F22T07/PrePear/milestone/3)
 
 
-## Misc
+# Misc
 
 
  
