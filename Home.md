@@ -54,9 +54,12 @@ Jiayin He | jiayin7
 
 * Part 4 -- Final Checkpoint
   * [Project Part 4 -- Final Checkpoint Info on eClass](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6332641)
+  * [Final Object-Oriented Design UML](https://github.com/CMPUT301F22T07/PrePear/wiki/Part-4-Final-Up-to-Date-Object-Oriented-Design)
+
+
 # Project Milestones
 * [Project Part 3 Milestone](https://github.com/CMPUT301F22T07/PrePear/milestone/3)
-# [Final Object-Oriented Design UML](https://github.com/CMPUT301F22T07/PrePear/wiki/Part-4-Final-Up-to-Date-Object-Oriented-Design)
+
 
 ## Misc
 
