@@ -66,7 +66,6 @@ Jiayin He | jiayin7
   * [Sprint Planning](https://github.com/CMPUT301F22T07/PrePear/wiki/Sprint-Planning-Records)
   * [Final App Demo Prep]()
 
-  ### THE END!!!
 
 
 # **Project Milestones**
