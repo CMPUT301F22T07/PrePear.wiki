@@ -33,7 +33,8 @@
 
 
 ## 11.23 - 11.26
-
+* Wrap up Meal Plan and Shopping List parts of our app
 ### Two days before DDL!!!
 ## 11.26 - 11.28
-
+* Extra functionalities implementation
+* Double-check and Enhance throughout 
