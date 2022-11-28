@@ -70,8 +70,8 @@ Jiayin He | jiayin7
 
 
 # **Project Milestones**
-* [Project Part 3 Milestone](https://github.com/CMPUT301F22T07/PrePear/milestone/3)
-
+* [_Project Part 3 Milestone_](https://github.com/CMPUT301F22T07/PrePear/milestone/3)
+* [_Project Part 4 Milestone_](https://github.com/CMPUT301F22T07/PrePear/milestone/4)
 
 # Misc
 
