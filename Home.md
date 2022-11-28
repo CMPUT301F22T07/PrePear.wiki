@@ -74,7 +74,7 @@ Jiayin He | jiayin7
 * [_Project Part 4 Milestone_](https://github.com/CMPUT301F22T07/PrePear/milestone/4)
 
 # Misc
-* **Use **
+* **Use**
     * [**Code Conventions.pdf**](https://github.com/CMPUT301F22T07/PrePear/files/10107299/Unread_Code.Conventions.Schoepp.pdf)
 
     * [**Javadoc.pdf**](https://github.com/CMPUT301F22T07/PrePear/files/10107301/Javadoc.pdf)
